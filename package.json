@@ -1,0 +1,36 @@
+{
+  "name": "ac-pixel-tool",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A browser-based Animal Crossing pixel design converter and editor.",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "predev": "npm run palette:generate",
+    "palette:generate": "node scripts/generate-palette.mjs",
+    "prebuild": "npm run palette:generate",
+    "build": "vite build",
+    "lint": "eslint .",
+    "test": "node --test",
+    "check": "npm test && npm run lint && npm run build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "vite": "^8.0.4"
+  }
+}
