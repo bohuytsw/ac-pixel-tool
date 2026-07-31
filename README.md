@@ -7,7 +7,7 @@ AC Pixel Tool converts an image into Front, Back, and Sleeves pixel grids,
 matches colors against the full in-game palette, and remaps all three parts
 to one shared palette of up to 15 colors.
 
-This is an unofficial community project and is not affiliated with Nintendo
+NOTE: This is an unofficial community project and is not affiliated with Nintendo
 or the Animal Crossing brand.
 
 ![Preview](docs/screenshots/preview.png)
@@ -97,12 +97,14 @@ The original palette data has been processed to:
 
 ## Project Structure
 
+```bash
 src/
 ├── components/
 ├── pages/
 ├── utils/
 ├── data/
 └── scripts/
+```
 
 ## Run locally
 
