@@ -21,6 +21,8 @@ All notable changes to this project will be documented here.
 - Replaced direct sRGB distance with perceptual Oklab distance.
 - Reduced the runtime palette from 6750 source records to 5837 unique colors.
 
+## [0.1.1] - update deployment
+
 ## [0.1.0] - Unreleased
 
 Initial public-ready development version.
